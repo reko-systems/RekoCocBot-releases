@@ -1,151 +1,154 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="RekoCocBot – Clash of Clans Bot für MuMu Player" width="100%">
+  <img src="assets/banner.svg" alt="RekoCocBot – Clash of Clans bot for MuMu Player" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases/latest"><img alt="Neueste Version" src="https://img.shields.io/github/v/release/reko-systems/RekoCocBot-releases?style=for-the-badge&label=Version&color=f5c242&labelColor=1d1f2b"></a>
-  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases"><img alt="Downloads gesamt" src="https://img.shields.io/github/downloads/reko-systems/RekoCocBot-releases/total?style=for-the-badge&label=Downloads&color=3fb950&labelColor=1d1f2b"></a>
-  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases/latest"><img alt="Veröffentlicht" src="https://img.shields.io/github/release-date/reko-systems/RekoCocBot-releases?style=for-the-badge&label=Ver%C3%B6ffentlicht&color=58a6ff&labelColor=1d1f2b"></a>
+  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/reko-systems/RekoCocBot-releases?style=for-the-badge&label=Version&color=f5c242&labelColor=1d1f2b"></a>
+  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/reko-systems/RekoCocBot-releases/total?style=for-the-badge&label=Downloads&color=3fb950&labelColor=1d1f2b"></a>
+  <a href="https://github.com/reko-systems/RekoCocBot-releases/releases/latest"><img alt="Released" src="https://img.shields.io/github/release-date/reko-systems/RekoCocBot-releases?style=for-the-badge&label=Released&color=58a6ff&labelColor=1d1f2b"></a>
 </p>
 <p align="center">
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white">
   <img alt="MuMu Player 12" src="https://img.shields.io/badge/MuMu%20Player-12-34c759?style=flat-square">
-  <img alt="1600x900" src="https://img.shields.io/badge/Aufl%C3%B6sung-1600%C3%97900-8b949e?style=flat-square">
-  <img alt="Spiel auf Englisch" src="https://img.shields.io/badge/Spielsprache-English-8b949e?style=flat-square">
-  <img alt="Ohne Admin-Rechte" src="https://img.shields.io/badge/Admin--Rechte-nicht%20n%C3%B6tig-8b949e?style=flat-square">
+  <img alt="1600x900" src="https://img.shields.io/badge/Resolution-1600%C3%97900-8b949e?style=flat-square">
+  <img alt="Game in English" src="https://img.shields.io/badge/Game%20language-English-8b949e?style=flat-square">
+  <img alt="No admin rights" src="https://img.shields.io/badge/Admin%20rights-not%20needed-8b949e?style=flat-square">
+  <img alt="Interface English / German" src="https://img.shields.io/badge/Interface-English%20%7C%20Deutsch-8b949e?style=flat-square">
 </p>
 
 <p align="center">
   <a href="https://github.com/reko-systems/RekoCocBot-releases/releases/latest">
-    <img alt="Jetzt herunterladen" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20Jetzt%20herunterladen-RekoCocBot--Setup.exe-f5c242?style=for-the-badge&labelColor=1d1f2b">
+    <img alt="Download now" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20Download%20now-RekoCocBot--Setup.exe-f5c242?style=for-the-badge&labelColor=1d1f2b">
   </a>
 </p>
 
 ---
 
-## ✨ Was RekoCocBot kann
+## ✨ What RekoCocBot does
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚔️ Angreifen & Farmen
-- **Hauptdorf & Bauarbeiterbasis**, automatischer Wechsel nach N Angriffen oder vollen Lagern
-- **Suche mit Mindestbeute** für Gold, Elixier und Dunkles Elixier – einzeln, „irgendeine“ oder „alle“, Schwellen sinken auf Wunsch schrittweise
-- **Einsatzzone wird pro Basis erkannt** – Truppen landen am Kartenrand, nie im roten Bereich
-- **Helden, Clan-Burg & Belagerung**, Fähigkeit pro Held nach X Sekunden
-- **Zauber** im Muster vor den Truppen, Rage & Freeze überlappen nicht
-- **Ranked-Modus**, auf Wunsch nur mit voller Clan-Burg
+### ⚔️ Attacking & farming
+- **Home village & builder base**, switches automatically after N attacks or full storages
+- **Search with minimum loot** for gold, elixir and dark elixir – each on its own, "any" or "all"; thresholds can drop step by step
+- **Deploy zone detected per base** – troops land at the map edge, never in the red area
+- **Heroes, Clan Castle & siege machines**, ability per hero after X seconds
+- **Spells** in a pattern ahead of the troops, Rage & Freeze don't overlap
+- **Ranked mode**, optionally only with a full Clan Castle
 
 </td>
 <td width="50%" valign="top">
 
-### 🏳️ Clever aufgeben
-- Eigene Regeln für **Farm, Ranked und Bauarbeiterbasis**
-- Nach **Beute** (Rest-% oder Stillstand), **Schaden** (Ziel-% oder Stillstand) oder **Timer**
-- Mindestdauer pro Kampf
-- Nicht genutzte Zauber bleiben erhalten
+### 🏳️ Smart surrender
+- Separate rules for **farming, ranked and builder base**
+- By **loot** (remaining % or no progress), **damage** (target % or no progress) or **timer**
+- Minimum duration per battle
+- Unused spells are kept
 
 ### 🛡️ Clan
-- **Auto-Spenden**, sobald eine Anfrage im Chat auftaucht
-- **Clanspiele**: passende Aufgabe wählen und starten
-- **Clan-Hauptstadt**: Raid-Angriffe und Hauptstadtgold
+- **Auto-donate** as soon as a request shows up in chat
+- **Clan Games**: picks a fitting challenge and starts it
+- **Clan Capital**: raid attacks and capital gold
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏰 Dorf
-- **Sammeln**: Rohstoff-Blasen, Schatzkammer, Beutewagen
-- **Uhrturm-Boost** – nur wenn er gratis ist
-- **Mauer-Upgrades** mit Reserve, „Upgrade More“ für viele Mauern auf einmal
-- Spiel startet neu und verbindet sich selbst nach Verbindungsabbrüchen
+### 🏰 Village
+- **Collecting**: resource bubbles, treasury, loot cart, reward popups and chests
+- **Clock Tower boost** – only when it is free
+- **Wall upgrades** with a reserve, "Upgrade More" for many walls at once
+- Restarts the game and reconnects by itself after connection drops
 
 </td>
 <td width="50%" valign="top">
 
-### ⏰ Zeitplan & Profile
-- **Arbeits- und Ruhezeiten** mit Zufallsabweichung oder **24/7**
-- Restzeit überlebt einen Neustart
-- **Mehrere Profile** = mehrere MuMu-Instanzen, alle gleichzeitig
-- **Statistik**: Beute pro Stunde, Tage, Diagramme, letzte Angriffe
+### ⏰ Schedule & profiles
+- **Work and rest times** with random variation, or **24/7**
+- Remaining time survives a restart
+- **Several profiles** = several MuMu instances, all at the same time
+- **Statistics**: loot per hour, days, charts, recent attacks
 
 </td>
 </tr>
 </table>
 
-### ⚡ Schnell
+### ⚡ Fast
 | | |
 |---|---|
-| 📸 Screenshot | **~60 ms** direkt aus dem Emulator (MuMu-IPC) |
+| 📸 Screenshot | **~60 ms** straight from the emulator (MuMu IPC) |
 | 👆 Tap | **~25 ms** |
-| 🔍 Bildschirm erkennen | **2–40 ms** über gelernte Button-Bilder, Texterkennung nur im Zweifel |
-| 📊 Beute / Schaden / Timer im Kampf | **~70 ms** in einem gebündelten Durchgang |
+| 🔍 Screen recognition | **2–40 ms** via learned button images, text recognition only when in doubt |
+| 📊 Loot / damage / timer in battle | **~70 ms** in one combined pass |
 
-### 🔒 Sicher
-- Drückt **nie** „Okay“ im Spiel-beenden-Dialog, **nie** „Cancel“ an Gebäuden (= Upgrade abbrechen) und **nie** „Finish Now“
-- Beantwortet riskante Dialoge (Juwelen, Kaufen, Upgrade stoppen …) immer mit der sicheren Option
-- **Einrichtungs-Check** vor jedem Start (nur lesend): MuMu-Version, Auflösung, DPI, Bildrate, Spielsprache
+### 🔒 Safe
+- **Never** presses "Okay" in the quit-game dialog, **never** "Cancel" on buildings (= cancel upgrade) and **never** "Finish Now"
+- Always answers risky dialogs (gems, buying, stopping an upgrade …) with the safe option
+- **Setup check** before every start (read-only): MuMu version, resolution, DPI, frame rate, game language
 
 ---
 
-## 📥 Installieren
+## 📥 Install
 
-1. **[Neueste Version herunterladen](https://github.com/reko-systems/RekoCocBot-releases/releases/latest)** → `RekoCocBot-Setup-x.y.z.exe`
-2. Setup ausführen – **keine Admin-Rechte, kein Python** nötig
-3. RekoCocBot starten, unter **Gerät** „Instanzen suchen“ und „🩺 Einrichtung prüfen“
+1. **[Download the latest version](https://github.com/reko-systems/RekoCocBot-releases/releases/latest)** → `RekoCocBot-Setup-x.y.z.exe`
+2. Run the setup – **no admin rights, no Python** needed
+3. Start RekoCocBot; the in-app **📖 Setup guide** walks you through MuMu, instances, profile and settings step by step
+
+The interface is in **English** by default; **German** can be chosen at the bottom of the sidebar (🌐, applies after a restart).
 
 > [!TIP]
-> Windows SmartScreen meldet unbekannte Programme? → **Weitere Informationen** → **Trotzdem ausführen**.
+> Windows SmartScreen warns about an unknown program? → **More info** → **Run anyway**.
 
-### MuMu einrichten
+### MuMu settings
 
-| Einstellung | Wert |
+| Setting | Value |
 |---|---|
 | Emulator | **MuMu Player 12** |
-| Auflösung | **1600 × 900** (Tablet), **240 DPI** |
-| Bildrate | **60 FPS**, „Bildrate dynamisch anpassen“ aus |
-| Leistung | mind. **2 CPU / 3 GB RAM** |
-| Spielsprache | **Englisch** |
+| Resolution | **1600 × 900** (tablet), **240 DPI** |
+| Frame rate | **60 FPS**, "dynamic frame rate" off |
+| Performance | at least **2 CPU / 3 GB RAM** |
+| Game language | **English** |
 
 ## 🔄 Updates
 
-RekoCocBot sucht beim Start nach einer neuen Version und installiert sie auf Wunsch selbst – laufende Profile werden gestoppt, das Setup installiert drüber und startet den Bot neu.
-Seitenleiste → **🔄 Updates** zeigt die Version und prüft von Hand. **Keine Anmeldung nötig.**
+RekoCocBot checks for a new version at start and every 30 minutes and installs it by itself – running profiles are stopped, the setup installs over the old version and restarts the bot.
+Sidebar → **🔄** shows the version and checks by hand. **No sign-in needed.**
 
-Einstellungen, Profile, Logs und gelernte Icons liegen in `%LOCALAPPDATA%\RekoCocBot` und bleiben bei Updates und beim Deinstallieren erhalten.
+Settings, profiles, logs and learned icons live in `%LOCALAPPDATA%\RekoCocBot` and are kept on updates and when uninstalling.
 
 ## ❓ FAQ
 
 <details>
-<summary><b>Brauche ich Python oder sonst etwas?</b></summary>
+<summary><b>Do I need Python or anything else?</b></summary>
 
-Nein. Nur Windows 10/11 und MuMu Player 12 mit Clash of Clans.
+No. Only Windows 10/11 and MuMu Player 12 with Clash of Clans.
 </details>
 
 <details>
-<summary><b>Kann ich nebenbei selbst spielen?</b></summary>
+<summary><b>Can I play myself in the meantime?</b></summary>
 
-Pausiere oder stoppe das Profil vorher – der Bot tippt sonst in derselben MuMu-Instanz mit.
+Pause or stop the profile first – otherwise the bot keeps tapping in the same MuMu instance.
 </details>
 
 <details>
-<summary><b>Mehrere Accounts gleichzeitig?</b></summary>
+<summary><b>Several accounts at once?</b></summary>
 
-Ja: eine MuMu-Instanz pro Account, ein Profil pro Instanz. Alle Profile laufen parallel.
+Yes: one MuMu instance per account, one profile per instance. All profiles run in parallel.
 </details>
 
 <details>
-<summary><b>Wo finde ich die Logs?</b></summary>
+<summary><b>Where are the logs?</b></summary>
 
-`%LOCALAPPDATA%\RekoCocBot\logs\cocbot.log` – oder direkt im Dashboard.
+`%LOCALAPPDATA%\RekoCocBot\logs\cocbot.log` – or right in the dashboard.
 </details>
 
 ---
 
 > [!WARNING]
-> Bots verstoßen gegen die Nutzungsbedingungen von Supercell. Accounts können gesperrt werden – **Nutzung auf eigenes Risiko**.
-> RekoCocBot steht in keiner Verbindung zu Supercell. „Clash of Clans“ ist eine Marke von Supercell Oy.
+> Bots violate Supercell's terms of service. Accounts can be banned – **use at your own risk**.
+> RekoCocBot is not affiliated with Supercell. "Clash of Clans" is a trademark of Supercell Oy.
 
-<p align="center"><sub>Hier liegen nur die Installer und Release-Notizen. Alle Versionen: <a href="https://github.com/reko-systems/RekoCocBot-releases/releases">Releases</a></sub></p>
+<p align="center"><sub>This repository only holds the installers and release notes. All versions: <a href="https://github.com/reko-systems/RekoCocBot-releases/releases">Releases</a></sub></p>

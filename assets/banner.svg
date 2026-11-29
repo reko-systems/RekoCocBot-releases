@@ -32,6 +32,6 @@
     <use href="#sword" transform="scale(-1,1)"/>
   </g>
   <text x="300" y="138" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Reko<tspan fill="#f5c242">CocBot</tspan></text>
-  <text x="304" y="190" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#aab0c0">Clash of Clans Bot für MuMu Player · Farmen · Spenden · Clan</text>
-  <text x="304" y="232" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#6f7689">Windows 10/11 · Setup.exe · automatische Updates</text>
+  <text x="304" y="190" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#aab0c0">Clash of Clans bot for MuMu Player · Farming · Donations · Clan</text>
+  <text x="304" y="232" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#6f7689">Windows 10/11 · Setup.exe · automatic updates</text>
 </svg>
